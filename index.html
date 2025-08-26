@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Ruban M</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ruban· Portfolio</title>
+  <link href=https://i.ibb.co/TMJKdBwt/1000038084.jpg
+        rel="stylesheet">
+  <style>
+    :root {
+      --main: #364f6b;
+      --accent: #ffb400;
+      --bg: #f7f9fb;
+      --white: #fff;
+      --shadow: 0 5px 20px rgba(54,79,107,0.11);
+    }
+    body {
+      margin: 0;
+      font-family: 'Quicksand', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--main);
+      min-height: 100vh;
+    }
+    .profile-card {
+      background: var(--white);
+      margin: 36px auto 28px auto;
+      box-shadow: var(--shadow);
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 400px;
+      padding: 42px 32px 32px 32px;
+      text-align: center;
+      position: relative;
+    }
+    .profile-photo {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid var(--accent);
+      margin-bottom: 18px;
+      background: #eee;
+    }
+    .profile-name {
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 1.4px;
+    }
+    .profile-role {
+      color: var(--accent);
+      font-size: 1.07em;
+      margin-top: 6px;
+      margin-bottom: 20px;
+    }
+    .quick-contacts {
+      display: flex;
+      gap: 22px;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .quick-contacts a {
+      color: var(--main);
+      background: #f7de8b;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 1.06em;
+      padding: 6px 14px;
+      transition: background 0.3s;
+      font-weight: 600;
+    }
+    .quick-contacts a:hover {
+      background: var(--accent);
+      color: var(--white);
+    }
+    nav {
+      margin: 20px 0 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+    }
+    nav a {
+      color: var(--main);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 4px 13px;
+      border-radius: 4px;
+      transition: background .2s, color .2s;
+    }
+    nav a:hover, nav a.active {
+      background: var(--accent);
+      color: var(--white);
+    }
+    .container {
+      max-width: 650px;
+      margin: 0 auto;
+      display: grid;
+      gap: 23px;
+      padding: 0 18px 24px 18px;
+    }
+    .card {
+      background: var(--white);
+      border-radius: 13px;
+      box-shadow: var(--shadow);
+      padding: 1.8em 2em 1.3em 2em;
+      margin-bottom: 0;
+      transition: box-shadow .2s;
+      animation: fadeIn .9s;
+    }
+    .card h2 {
+      color: var(--main);
+      margin-top: 0; margin-bottom: 12px;
+      font-size: 1.25em;
+      letter-spacing: 1.1px;
+    }
+    .about, .edu-row, .ach-row, .hob-row {
+      font-size: 1.11em;
+      margin-bottom: 6px;
+      line-height: 1.6;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 8px;
+    }
+    .skill-badge {
+      background: var(--main);
+      color: var(--white);
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 11px;
+      font-size: 1em;
+      letter-spacing: .55px;
+    }
+    .ach-row span, .hob-row span, .edu-row span {
+      margin-right: 8px;
+      font-size: 1.1em;
+    }
+    .footer {
+      margin: 20px 0 9px 0;
+      text-align: center;
+      color: #b0b7c7;
+      font-size: 1.05em;
+    }
+    @keyframes fadeIn {
+      0%{opacity:0;}
+      100%{opacity:1;}
+    }
+    @media (max-width: 600px) {
+      .profile-card {max-width: 97vw; padding:6vw 2vw;}
+      .container {padding: 0 1vw;}
+      .card{padding:5vw 3vw;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Profile Card -->
+  <div class="profile-card">
+    <img class="profile-photo" src="https://i.ibb.co/TMJKdBwt/1000038084.jpg alt="Profile Photo"/>
+    <!-- Replace the above src with your own photo! For example: src="hari_photo.jpg" -->
+    <div class="profile-name">Ruban M</div>
+    <div class="profile-role">Aspiring software developer</div>
+    <div class="quick-contacts">
+      <a href="tel:9487250929">📞 8838556676</a>
+      <a href="mailto:hariprasath2006p@gmail.com">📧 rubanruban3821@gmail.com</a>
+    </div>
+    <nav>
+      <a href="#about" class="active">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#hobbies">Hobbies</a>
+    </nav>
+  </div>
+  <!-- Content -->
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <div class="about">
+        To begin my career as a software developer in a reputed company where I can apply my programming skills and grow professionally.
+      </div>
+    </section>
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <div class="edu-row"><span>🎓</span><strong>BCA</strong>, Chikkanna Govt Arts College, Tiruppur (2024–2027) <span style="color:#26bf6c; font-size:0.93em">[Pursuing]</span></div>
+      <div class="edu-row"><span>🏫</span>GHSS Mathur (2024) – 63%</div>
+    </section>
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <span class="skill-badge">C</span>
+        <span class="skill-badge">C++</span>
+        <span class="skill-badge">Java</span>
+        <span class="skill-badge">HTML</span>
+        <span class="skill-badge">CSS</span>
+        <span class="skill-badge">JavaScript</span>
+      </div>
+    </section>
+    <section id="achievements" class="card">
+      <h2>Achievements</h2>
+      <div class="ach-row"><span>🏅</span> District level handball player</div>
+      <div class="ach-row"><span>🏏</span> Cricket player</div>
+    </section>
+    <section id="hobbies" class="card">
+      <h2>Hobbies & Interests</h2>
+      <div class="hob-row"><span>🏀</span> playing handball</div>
+      <div class="hob-row"><span>🏏</span> Playing Cricket</div>
+      <div class="hob-row"><span>💻</span> Learning Coding & Exploring Technology</div>
+    </section>
+  </main>
+  <div class="footer">
+    &copy; 2025 Ruban· Portfolio Design
+  </div>
+  <script>
+    // Navbar active state
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', function(){
+        navLinks.forEach(l=>l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
